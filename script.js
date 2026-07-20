@@ -22,7 +22,7 @@ const LOCATIONS = [
   {
     name: "Bawadi Mall",
     photo: "assets/bawadi_mall_img.jpg",
-    floormap: "assets/Bawadi_mall_floormap.jpg",
+    floormap: "assets/Bawadi_Mall_floormap.jpg",
     directions: "https://www.google.com/maps/search/?api=1&query=Bawadi+Mall+Al+Ain"
   },
   {
